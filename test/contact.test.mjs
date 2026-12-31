@@ -96,7 +96,7 @@ test("english and french pages share one contact form", () => {
   assert.match(fr, />Message </);
   assert.match(html, /#contact \{ scroll-margin-top:/);
   assert.match(html, /Accept: "application\/json"/);
-  assert.match(html, /"home","mission","skills","community","certifications","leadership","contact"/);
+  assert.match(html, /"home","projects","mission","skills","community","certifications","leadership","contact"/);
 });
 
 function startServer() {
